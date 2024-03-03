@@ -1,1 +1,1 @@
-Welcome to the pythoproject wiki!
+print("Welcome to the pythoproject wiki!")
